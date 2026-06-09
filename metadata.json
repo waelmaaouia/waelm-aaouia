@@ -1,0 +1,6 @@
+{
+  "name": "Music Colors",
+  "description": "مشغل موسيقى ألوان رائع لتشغيل الموسيقى من يوتيوب مع مؤثرات بصرية مذهلة ومتحركة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
